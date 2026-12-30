@@ -1,0 +1,5 @@
+# Branch head manifest — 2026-12-30T13-42-34Z
+# repo: wonderben-code/gnosis-ai
+# Each line: <branch> <tab> <head sha>. A commit hash contains its
+# entire ancestry, so stamping these heads stamps all history behind them.
+main	73ada827c3f3bbe74ae828ed7cf4a4d133163784
